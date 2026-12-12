@@ -48,7 +48,7 @@ The browser sends simple HTTP requests (`/motor?speed=`, `/steer?angle=`, `/stop
 | `cad/rc-carstls/biggerbelt.stl`, `cad/rc-carstls/smallbelt2.stl` | <!-- TODO: what these are --> |
 
 ## Code
-`arduinocode/code`: Arduino sketch for the ESP32 (libraries: `WiFi`, `ESP32Servo`).
+`arduinocode/car_toy_joystick.ino`: Arduino sketch for the ESP32 (libraries: `WiFi`, `ESP32Servo`).
 
 Before uploading the code, change the Wi-Fi password in the sketch:
 ```cpp
